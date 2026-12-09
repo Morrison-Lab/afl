@@ -1,0 +1,27 @@
+---
+title: "The Chomsky hierarchy"
+format:
+  html: default
+  revealjs:
+    output-file: chomsky-hierarchy-slides.html
+  pdf:
+    output-file: chomsky-hierarchy-handout.pdf
+  docx:
+    output-file: chomsky-hierarchy.docx
+---
+
+This page places the regular and context-free languages among the larger classes that Turing machines recognize.
+
+This page is a stub.
+It will cover:
+
+- regular, context-free, context-sensitive and recursively enumerable languages
+- the machine that matches each class
+- decidable and undecidable questions about each class
+
+## Background {.unnumbered}
+
+This page builds on:
+
+- [Models of computation](https://morrison-lab.github.io/ccds/models-of-computation.html): Turing machines are defined there
+- [Computability](https://morrison-lab.github.io/ccds/computability.html): undecidable problems are covered there

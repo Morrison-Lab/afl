@@ -1,5 +1,5 @@
 ---
-title: "Quarto Website Template"
+title: "Automata and Formal Languages"
 format:
   html: default
   revealjs:
@@ -12,67 +12,43 @@ format:
 
 # Welcome {.unnumbered}
 
-This is a Quarto website template that you can use to create your own website.
+These notes collect the theory of automata and formal languages
+that follows the finite automata of CSCI 201.
+Deterministic finite automata are defined in the
+[Discrete Structures for Computing](https://morrison-lab.github.io/dsc/chapters/dfa.html) notes,
+and sets and functions in the
+[Math for Computer Science](https://morrison-lab.github.io/mcs/) notes;
+these notes link to both rather than repeat them.
+Turing machines, computability and complexity are on the
+[Computational Complexity for Data Science](https://morrison-lab.github.io/ccds/) site.
+
+They serve WWU's CSCI 401 and CSCI 510 (Automata and Formal Language Theory)
+at [Western Washington University](https://www.wwu.edu/).
+
+## Scope {.unnumbered}
+
+These notes are new, and every page is still a stub that lists what it will cover.
+The planned pages are:
+
+- **Regular languages**:
+  - [Regular languages and regular expressions](chapters/regular-languages.qmd)
+  - [Nondeterministic finite automata](chapters/nfa.qmd)
+  - [Nonregular languages](chapters/nonregular-languages.qmd)
+- **Context-free languages**:
+  - [Context-free grammars](chapters/context-free-grammars.qmd)
+  - [Pushdown automata](chapters/pushdown-automata.qmd)
+  - [The Chomsky hierarchy](chapters/chomsky-hierarchy.qmd)
 
 The notes are available in multiple formats:
 
 - **HTML Website**: Navigate using the navbar for easy access to all pages
-- **RevealJS Slides**: Each chapter can generate a presentation format with `-slides.html` suffix
-- **PDF Handouts**: Each chapter can generate a PDF handout with `-handout.pdf` suffix
-- **DOCX Documents**: Each chapter can generate a Microsoft Word document with `.docx` extension
+- **RevealJS Slides**: Each page can generate a presentation format with `-slides.html` suffix
+- **PDF Handouts**: Each page can generate a PDF handout with `-handout.pdf` suffix
+- **DOCX Documents**: Each page can generate a Microsoft Word document with `.docx` extension
 
-## About this website
+## License {.unnumbered}
 
-This website is built with [Quarto](https://quarto.org/), an open-source scientific and technical publishing system. You can use Quarto to create books, websites, blogs, presentations, and more from markdown files.
-
-## Getting Started
-
-To use this template:
-
-1. **Update the configuration**: Edit `_quarto-website.yml` to change the website title, site URL, and navigation menu.
-
-2. **Add your content**: Create new `.qmd` files for each page and add them to the navigation menu and the sidebar in `_quarto-website.yml` (the sidebar order sets the previous/next page links).
-
-3. **Customize the style**: Modify `styles.css` to change the appearance of your website.
-
-4. **Add references**: Update `references.bib` with your citations.
-
-## Building the website
-
-To render the website locally:
-
-```bash
-quarto render
-```
-
-To preview the website with live reload:
-
-```bash
-quarto preview
-```
-
-The rendered output will be in the `_site/` directory, which can be published to GitHub Pages.
-
-## Publishing to GitHub Pages
-
-This template includes a GitHub Actions workflow that automatically builds and publishes your website to GitHub Pages when you push to the main branch.
-
-To enable GitHub Pages:
-
-1. Go to your repository settings
-2. Navigate to "Pages" in the left sidebar
-3. Under "Build and deployment", set Source to "GitHub Actions"
-4. Push your changes to the main branch
-5. The workflow will automatically build and deploy your website
-
-Your website will be available at `https://YOUR-USERNAME.github.io/YOUR-REPO/`
-
-## License
-
-Add your license information here.
-
-## References {.unnumbered}
-
-::: {#refs}
-:::
-
+The notes are released under the
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license (CC BY 4.0),
+and their code under the MIT License;
+the `LICENSE.md` file in the [repository](https://github.com/Morrison-Lab/afl) says which covers what.

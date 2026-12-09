@@ -1,0 +1,26 @@
+---
+title: "Pushdown automata"
+format:
+  html: default
+  revealjs:
+    output-file: pushdown-automata-slides.html
+  pdf:
+    output-file: pushdown-automata-handout.pdf
+  docx:
+    output-file: pushdown-automata.docx
+---
+
+This page covers the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.
+
+This page is a stub.
+It will cover:
+
+- pushdown automata
+- equivalence with context-free grammars
+- the pumping lemma for context-free languages
+
+## Background {.unnumbered}
+
+This page builds on:
+
+- [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html): a pushdown automaton extends a state machine with a stack
