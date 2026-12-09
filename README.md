@@ -10,6 +10,3 @@ git submodule update --init --recursive
 quarto render
 ```
 
-## License
-
-The notes are under CC BY 4.0 and the code under the MIT License.
