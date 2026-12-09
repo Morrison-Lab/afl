@@ -5,7 +5,8 @@
       "source": {
         "source": "github",
         "repo": "Morrison-Lab/ai-config"
-      }
+      },
+      "autoUpdate": true
     },
     "posit-dev-skills": {
       "source": {
