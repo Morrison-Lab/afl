@@ -5,6 +5,7 @@ SERG
 TinyTeX
 UCD
 actionlint
+automata
 dropdown
 ebsite
 emplate
@@ -12,6 +13,7 @@ gha
 glitchy
 lintr
 navbar
+pushdown
 rulesets
 uarto
 zizmor
