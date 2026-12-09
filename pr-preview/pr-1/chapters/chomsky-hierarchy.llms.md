@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:52:25 (PST)
+Last modified: 2026-12-09 13:58:07 (PST)
 
 Planned content: where the regular and context-free languages sit among the larger classes that Turing machines recognize.
 
-This page is a stub. It will cover:
+Topics to cover:
 
 - regular, context-free, context-sensitive and recursively enumerable languages
 - the machine that matches each class
@@ -16,7 +16,7 @@ This page is a stub. It will cover:
 
 ## Background
 
-This page builds on:
+Background pages:
 
 - [Models of computation](https://morrison-lab.github.io/ccds/models-of-computation.html): Turing machines are defined there
 - [Computability](https://morrison-lab.github.io/ccds/computability.html): undecidable problems are covered there

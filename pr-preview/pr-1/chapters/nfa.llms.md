@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:52:25 (PST)
+Last modified: 2026-12-09 13:58:07 (PST)
 
 Planned content: nondeterministic finite automata and why they accept exactly the regular languages.
 
-This page is a stub. It will cover:
+Topics to cover:
 
 - nondeterministic finite automata and epsilon-transitions
 - the subset construction
@@ -16,7 +16,7 @@ This page is a stub. It will cover:
 
 ## Background
 
-This page builds on:
+Background pages:
 
 - [Deterministic finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html): every DFA is an NFA, and the subset construction turns an NFA into a DFA
 

@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:52:25 (PST)
+Last modified: 2026-12-09 13:58:07 (PST)
 
 Planned content: grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.
 
-This page is a stub. It will cover:
+Topics to cover:
 
 - context-free grammars and derivations
 - parse trees and ambiguity
@@ -16,7 +16,7 @@ This page is a stub. It will cover:
 
 ## Background
 
-This page builds on:
+Background pages:
 
 - [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html): a derivation is drawn as a parse tree
 - [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html): proofs about grammars induct on the length of a derivation

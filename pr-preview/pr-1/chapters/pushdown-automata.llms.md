@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:52:25 (PST)
+Last modified: 2026-12-09 13:58:07 (PST)
 
 Planned content: the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.
 
-This page is a stub. It will cover:
+Topics to cover:
 
 - pushdown automata
 - equivalence with context-free grammars
@@ -16,7 +16,7 @@ This page is a stub. It will cover:
 
 ## Background
 
-This page builds on:
+Background pages:
 
 - [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html): a pushdown automaton extends a state machine with a stack
 
