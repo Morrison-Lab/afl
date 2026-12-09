@@ -24,4 +24,5 @@ Topics to cover:
 Background pages:
 
 - [Deterministic finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html):
-  every DFA is an NFA, and the subset construction turns an NFA into a DFA
+  every DFA is an NFA,
+  and the subset construction turns an NFA into a DFA
