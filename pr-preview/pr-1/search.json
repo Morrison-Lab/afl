@@ -1,0 +1,232 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Automata and Formal Languages",
+    "section": "",
+    "text": "These notes collect the theory of automata and formal languages that follows the finite automata of CSCI 201. Deterministic finite automata are defined in the Discrete Structures for Computing notes, and sets and functions in the Math for Computer Science notes; these notes link to both rather than repeat them. Turing machines, computability and complexity are on the Computational Complexity for Data Science site.\nThey serve WWU’s CSCI 401 and CSCI 510 (Automata and Formal Language Theory) at Western Washington University.\n\n\nThese notes are new, and every page is still a stub that lists what it will cover. The planned pages are:\n\nRegular languages:\n\nthe Regular languages and regular expressions page\nthe Nondeterministic finite automata page\nthe Nonregular languages page\n\nContext-free languages:\n\nthe Context-free grammars page\nthe Pushdown automata page\nthe The Chomsky hierarchy page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension\n\n\n\n\nThe notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#scope",
+    "href": "index.html#scope",
+    "title": "Automata and Formal Languages",
+    "section": "",
+    "text": "These notes are new, and every page is still a stub that lists what it will cover. The planned pages are:\n\nRegular languages:\n\nthe Regular languages and regular expressions page\nthe Nondeterministic finite automata page\nthe Nonregular languages page\n\nContext-free languages:\n\nthe Context-free grammars page\nthe Pushdown automata page\nthe The Chomsky hierarchy page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#license",
+    "href": "index.html#license",
+    "title": "Automata and Formal Languages",
+    "section": "",
+    "text": "The notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index-slides.html#scope",
+    "href": "index-slides.html#scope",
+    "title": "Automata and Formal Languages",
+    "section": "Scope",
+    "text": "Scope"
+  },
+  {
+    "objectID": "index-slides.html#license",
+    "href": "index-slides.html#license",
+    "title": "Automata and Formal Languages",
+    "section": "License",
+    "text": "License"
+  },
+  {
+    "objectID": "chapters/pushdown-automata.html",
+    "href": "chapters/pushdown-automata.html",
+    "title": "Pushdown automata",
+    "section": "",
+    "text": "This page covers the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.\nThis page is a stub. It will cover:",
+    "crumbs": [
+      "Home",
+      "Context-free languages",
+      "Pushdown automata"
+    ]
+  },
+  {
+    "objectID": "chapters/pushdown-automata.html#background",
+    "href": "chapters/pushdown-automata.html#background",
+    "title": "Pushdown automata",
+    "section": "Background",
+    "text": "Background\nThis page builds on:\n\nState machines: a pushdown automaton extends a state machine with a stack",
+    "crumbs": [
+      "Home",
+      "Context-free languages",
+      "Pushdown automata"
+    ]
+  },
+  {
+    "objectID": "chapters/pushdown-automata-slides.html#background",
+    "href": "chapters/pushdown-automata-slides.html#background",
+    "title": "Pushdown automata",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/nfa.html",
+    "href": "chapters/nfa.html",
+    "title": "Nondeterministic finite automata",
+    "section": "",
+    "text": "This page covers nondeterministic finite automata and why they accept exactly the regular languages.\nThis page is a stub. It will cover:",
+    "crumbs": [
+      "Home",
+      "Regular languages",
+      "Nondeterministic finite automata"
+    ]
+  },
+  {
+    "objectID": "chapters/nfa.html#background",
+    "href": "chapters/nfa.html#background",
+    "title": "Nondeterministic finite automata",
+    "section": "Background",
+    "text": "Background\nThis page builds on:\n\nDeterministic finite automata: every DFA is an NFA, and the subset construction turns an NFA into a DFA",
+    "crumbs": [
+      "Home",
+      "Regular languages",
+      "Nondeterministic finite automata"
+    ]
+  },
+  {
+    "objectID": "chapters/nfa-slides.html#background",
+    "href": "chapters/nfa-slides.html#background",
+    "title": "Nondeterministic finite automata",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/chomsky-hierarchy.html",
+    "href": "chapters/chomsky-hierarchy.html",
+    "title": "The Chomsky hierarchy",
+    "section": "",
+    "text": "This page places the regular and context-free languages among the larger classes that Turing machines recognize.\nThis page is a stub. It will cover:",
+    "crumbs": [
+      "Home",
+      "Context-free languages",
+      "The Chomsky hierarchy"
+    ]
+  },
+  {
+    "objectID": "chapters/chomsky-hierarchy.html#background",
+    "href": "chapters/chomsky-hierarchy.html#background",
+    "title": "The Chomsky hierarchy",
+    "section": "Background",
+    "text": "Background\nThis page builds on:\n\nModels of computation: Turing machines are defined there\nComputability: undecidable problems are covered there",
+    "crumbs": [
+      "Home",
+      "Context-free languages",
+      "The Chomsky hierarchy"
+    ]
+  },
+  {
+    "objectID": "chapters/chomsky-hierarchy-slides.html#background",
+    "href": "chapters/chomsky-hierarchy-slides.html#background",
+    "title": "The Chomsky hierarchy",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/context-free-grammars-slides.html#background",
+    "href": "chapters/context-free-grammars-slides.html#background",
+    "title": "Context-free grammars",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/context-free-grammars.html",
+    "href": "chapters/context-free-grammars.html",
+    "title": "Context-free grammars",
+    "section": "",
+    "text": "This page covers grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.\nThis page is a stub. It will cover:",
+    "crumbs": [
+      "Home",
+      "Context-free languages",
+      "Context-free grammars"
+    ]
+  },
+  {
+    "objectID": "chapters/context-free-grammars.html#background",
+    "href": "chapters/context-free-grammars.html#background",
+    "title": "Context-free grammars",
+    "section": "Background",
+    "text": "Background\nThis page builds on:\n\nTrees: a derivation is drawn as a parse tree\nInduction: proofs about grammars induct on the length of a derivation",
+    "crumbs": [
+      "Home",
+      "Context-free languages",
+      "Context-free grammars"
+    ]
+  },
+  {
+    "objectID": "chapters/nonregular-languages-slides.html#background",
+    "href": "chapters/nonregular-languages-slides.html#background",
+    "title": "Nonregular languages",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/nonregular-languages.html",
+    "href": "chapters/nonregular-languages.html",
+    "title": "Nonregular languages",
+    "section": "",
+    "text": "This page covers how to prove that a language is not regular, and how to find the smallest automaton for one that is.\nThis page is a stub. It will cover:",
+    "crumbs": [
+      "Home",
+      "Regular languages",
+      "Nonregular languages"
+    ]
+  },
+  {
+    "objectID": "chapters/nonregular-languages.html#background",
+    "href": "chapters/nonregular-languages.html#background",
+    "title": "Nonregular languages",
+    "section": "Background",
+    "text": "Background\nThis page builds on:\n\nProof by contradiction: pumping-lemma proofs argue by contradiction\nEquivalence relations: Myhill-Nerode classifies strings by an equivalence relation",
+    "crumbs": [
+      "Home",
+      "Regular languages",
+      "Nonregular languages"
+    ]
+  },
+  {
+    "objectID": "chapters/regular-languages-slides.html#background",
+    "href": "chapters/regular-languages-slides.html#background",
+    "title": "Regular languages and regular expressions",
+    "section": "Background",
+    "text": "Background"
+  },
+  {
+    "objectID": "chapters/regular-languages.html",
+    "href": "chapters/regular-languages.html",
+    "title": "Regular languages and regular expressions",
+    "section": "",
+    "text": "This page covers formal languages as sets of strings, the regular languages, and the regular expressions that describe them.\nThis page is a stub. It will cover:",
+    "crumbs": [
+      "Home",
+      "Regular languages",
+      "Regular languages and regular expressions"
+    ]
+  },
+  {
+    "objectID": "chapters/regular-languages.html#background",
+    "href": "chapters/regular-languages.html#background",
+    "title": "Regular languages and regular expressions",
+    "section": "Background",
+    "text": "Background\nThis page builds on:\n\nSets: a formal language is a set of strings\nDeterministic finite automata: a regular language is one that some finite automaton accepts",
+    "crumbs": [
+      "Home",
+      "Regular languages",
+      "Regular languages and regular expressions"
+    ]
+  }
+]
