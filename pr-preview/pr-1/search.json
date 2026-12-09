@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Automata and Formal Languages",
     "section": "",
-    "text": "Automata and Formal Languages starts where the finite automata of CSCI 201 stop: nondeterminism, nonregular languages, grammars and pushdown automata. Deterministic finite automata are defined in the Discrete Structures for Computing notes, and sets and functions in the Math for Computer Science notes; the pages here link to both rather than repeat them. Turing machines, computability and complexity are on the Computational Complexity for Data Science site.\nThey serve WWU’s CSCI 401 and CSCI 510 (Automata and Formal Language Theory) at Western Washington University.\n\n\nEvery page is still a stub that lists its planned topics. The stub pages are:\n\nRegular languages:\n\nthe Regular languages and regular expressions page\nthe Nondeterministic finite automata page\nthe Nonregular languages page\n\nContext-free languages:\n\nthe Context-free grammars page\nthe Pushdown automata page\nthe Chomsky hierarchy page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension\n\n\n\n\nThe notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
+    "text": "Automata and Formal Languages starts where the finite automata of CSCI 201 stop: nondeterminism, nonregular languages, grammars and pushdown automata. Deterministic finite automata are defined in the Discrete Structures for Computing notes, and sets and functions in the Math for Computer Science notes; the pages here link to both rather than repeat them. Turing machines, computability and complexity are on the Computational Complexity for Data Science site.\nThey serve WWU’s CSCI 401 and CSCI 510 (Automata and Formal Language Theory) at Western Washington University.\n\n\nEvery page is still a stub that lists its planned topics. The stub pages are:\n\nRegular languages:\n\nthe Regular languages and regular expressions page\nthe Nondeterministic finite automata page\nthe Nonregular languages page\n\nContext-free languages:\n\nthe Context-free grammars page\nthe Pushdown automata page\nthe Chomsky hierarchy page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension",
     "crumbs": [
       "Home"
     ]
@@ -20,28 +20,11 @@
     ]
   },
   {
-    "objectID": "index.html#license",
-    "href": "index.html#license",
-    "title": "Automata and Formal Languages",
-    "section": "",
-    "text": "The notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
     "objectID": "index-slides.html#scope",
     "href": "index-slides.html#scope",
     "title": "Automata and Formal Languages",
     "section": "Scope",
     "text": "Scope"
-  },
-  {
-    "objectID": "index-slides.html#license",
-    "href": "index-slides.html#license",
-    "title": "Automata and Formal Languages",
-    "section": "License",
-    "text": "License"
   },
   {
     "objectID": "chapters/pushdown-automata.html",
