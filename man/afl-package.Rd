@@ -6,7 +6,7 @@
 \alias{afl-package}
 \title{afl: Automata and Formal Languages}
 \description{
-A template for creating websites with Quarto. Includes support for multiple output formats including HTML, DOCX, RevealJS slides, and PDF handouts.
+Lecture notes on automata and formal languages: regular languages, nondeterministic automata, context-free grammars, pushdown automata and the Chomsky hierarchy. Includes support for multiple output formats including HTML, DOCX, RevealJS slides, and PDF handouts.
 }
 \seealso{
 Useful links:

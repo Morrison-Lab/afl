@@ -10,10 +10,10 @@ format:
     output-file: chomsky-hierarchy.docx
 ---
 
-Planned content: where the regular and context-free languages sit among the larger classes that Turing machines recognize.
+Planned content:
+where the regular and context-free languages sit among the larger classes that Turing machines recognize.
 
-This page is a stub.
-It will cover:
+Topics to cover:
 
 - regular, context-free, context-sensitive and recursively enumerable languages
 - the machine that matches each class
@@ -21,7 +21,9 @@ It will cover:
 
 ## Background {.unnumbered}
 
-This page builds on:
+Background pages:
 
-- [Models of computation](https://morrison-lab.github.io/ccds/models-of-computation.html): Turing machines are defined there
-- [Computability](https://morrison-lab.github.io/ccds/computability.html): undecidable problems are covered there
+- [Models of computation](https://morrison-lab.github.io/ccds/models-of-computation.html):
+  Turing machines are defined there
+- [Computability](https://morrison-lab.github.io/ccds/computability.html):
+  undecidable problems are covered there
