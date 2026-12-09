@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Automata and Formal Languages",
     "section": "",
-    "text": "These notes collect the theory of automata and formal languages that follows the finite automata of CSCI 201. Deterministic finite automata are defined in the Discrete Structures for Computing notes, and sets and functions in the Math for Computer Science notes; these notes link to both rather than repeat them. Turing machines, computability and complexity are on the Computational Complexity for Data Science site.\nThey serve WWU’s CSCI 401 and CSCI 510 (Automata and Formal Language Theory) at Western Washington University.\n\n\nThese notes are new, and every page is still a stub that lists what it will cover. The planned pages are:\n\nRegular languages:\n\nthe Regular languages and regular expressions page\nthe Nondeterministic finite automata page\nthe Nonregular languages page\n\nContext-free languages:\n\nthe Context-free grammars page\nthe Pushdown automata page\nthe The Chomsky hierarchy page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension\n\n\n\n\nThe notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
+    "text": "Automata and Formal Languages collects the theory of automata and formal languages that follows the finite automata of CSCI 201. Deterministic finite automata are defined in the Discrete Structures for Computing notes, and sets and functions in the Math for Computer Science notes; these notes link to both rather than repeat them. Turing machines, computability and complexity are on the Computational Complexity for Data Science site.\nThey serve WWU’s CSCI 401 and CSCI 510 (Automata and Formal Language Theory) at Western Washington University.\n\n\nThese notes are new, and every page is still a stub that lists what it will cover. The planned pages are:\n\nRegular languages:\n\nthe Regular languages and regular expressions page\nthe Nondeterministic finite automata page\nthe Nonregular languages page\n\nContext-free languages:\n\nthe Context-free grammars page\nthe Pushdown automata page\nthe The Chomsky hierarchy page\n\n\nThe notes are available in multiple formats:\n\nHTML Website: Navigate using the navbar for easy access to all pages\nRevealJS Slides: Each page can generate a presentation format with -slides.html suffix\nPDF Handouts: Each page can generate a PDF handout with -handout.pdf suffix\nDOCX Documents: Each page can generate a Microsoft Word document with .docx extension\n\n\n\n\nThe notes are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), and their code under the MIT License; the LICENSE.md file in the repository says which covers what.",
     "crumbs": [
       "Home"
     ]
@@ -48,7 +48,7 @@
     "href": "chapters/pushdown-automata.html",
     "title": "Pushdown automata",
     "section": "",
-    "text": "This page covers the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.\nThis page is a stub. It will cover:",
+    "text": "Planned content: the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.\nThis page is a stub. It will cover:",
     "crumbs": [
       "Home",
       "Context-free languages",
@@ -79,7 +79,7 @@
     "href": "chapters/nfa.html",
     "title": "Nondeterministic finite automata",
     "section": "",
-    "text": "This page covers nondeterministic finite automata and why they accept exactly the regular languages.\nThis page is a stub. It will cover:",
+    "text": "Planned content: nondeterministic finite automata and why they accept exactly the regular languages.\nThis page is a stub. It will cover:",
     "crumbs": [
       "Home",
       "Regular languages",
@@ -110,7 +110,7 @@
     "href": "chapters/chomsky-hierarchy.html",
     "title": "The Chomsky hierarchy",
     "section": "",
-    "text": "This page places the regular and context-free languages among the larger classes that Turing machines recognize.\nThis page is a stub. It will cover:",
+    "text": "Planned content: where the regular and context-free languages sit among the larger classes that Turing machines recognize.\nThis page is a stub. It will cover:",
     "crumbs": [
       "Home",
       "Context-free languages",
@@ -148,7 +148,7 @@
     "href": "chapters/context-free-grammars.html",
     "title": "Context-free grammars",
     "section": "",
-    "text": "This page covers grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.\nThis page is a stub. It will cover:",
+    "text": "Planned content: grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.\nThis page is a stub. It will cover:",
     "crumbs": [
       "Home",
       "Context-free languages",
@@ -179,7 +179,7 @@
     "href": "chapters/nonregular-languages.html",
     "title": "Nonregular languages",
     "section": "",
-    "text": "This page covers how to prove that a language is not regular, and how to find the smallest automaton for one that is.\nThis page is a stub. It will cover:",
+    "text": "Planned content: how to prove that a language is not regular, and how to find the smallest automaton for one that is.\nThis page is a stub. It will cover:",
     "crumbs": [
       "Home",
       "Regular languages",
@@ -210,7 +210,7 @@
     "href": "chapters/regular-languages.html",
     "title": "Regular languages and regular expressions",
     "section": "",
-    "text": "This page covers formal languages as sets of strings, the regular languages, and the regular expressions that describe them.\nThis page is a stub. It will cover:",
+    "text": "Planned content: formal languages as sets of strings, the regular languages, and the regular expressions that describe them.\nThis page is a stub. It will cover:",
     "crumbs": [
       "Home",
       "Regular languages",

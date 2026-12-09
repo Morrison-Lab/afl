@@ -4,9 +4,9 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:47:57 (PST)
+Last modified: 2026-12-09 13:52:25 (PST)
 
-This page covers how to prove that a language is not regular, and how to find the smallest automaton for one that is.
+Planned content: how to prove that a language is not regular, and how to find the smallest automaton for one that is.
 
 This page is a stub. It will cover:
 

@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:47:57 (PST)
+Last modified: 2026-12-09 13:52:25 (PST)
 
 # Welcome
 
-These notes collect the theory of automata and formal languages that follows the finite automata of CSCI 201. Deterministic finite automata are defined in the [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/chapters/dfa.html) notes, and sets and functions in the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes; these notes link to both rather than repeat them. Turing machines, computability and complexity are on the [Computational Complexity for Data Science](https://morrison-lab.github.io/ccds/) site.
+*Automata and Formal Languages* collects the theory of automata and formal languages that follows the finite automata of CSCI 201. Deterministic finite automata are defined in the [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/chapters/dfa.html) notes, and sets and functions in the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes; these notes link to both rather than repeat them. Turing machines, computability and complexity are on the [Computational Complexity for Data Science](https://morrison-lab.github.io/ccds/) site.
 
 They serve WWU’s CSCI 401 and CSCI 510 (Automata and Formal Language Theory) at [Western Washington University](https://www.wwu.edu/).
 

@@ -4,9 +4,9 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:47:57 (PST)
+Last modified: 2026-12-09 13:52:25 (PST)
 
-This page covers the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.
+Planned content: the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.
 
 This page is a stub. It will cover:
 

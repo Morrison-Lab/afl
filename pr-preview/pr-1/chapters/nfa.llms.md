@@ -4,9 +4,9 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:47:57 (PST)
+Last modified: 2026-12-09 13:52:25 (PST)
 
-This page covers nondeterministic finite automata and why they accept exactly the regular languages.
+Planned content: nondeterministic finite automata and why they accept exactly the regular languages.
 
 This page is a stub. It will cover:
 

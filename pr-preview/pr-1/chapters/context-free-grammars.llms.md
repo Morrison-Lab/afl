@@ -4,9 +4,9 @@ Code
 
 Published
 
-Last modified: 2026-12-09 13:47:57 (PST)
+Last modified: 2026-12-09 13:52:25 (PST)
 
-This page covers grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.
+Planned content: grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.
 
 This page is a stub. It will cover:
 
