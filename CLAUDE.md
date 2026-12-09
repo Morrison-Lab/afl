@@ -80,7 +80,7 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 `.claude/settings.json` declares the `Morrison-Lab` marketplace (source:
 [`Morrison-Lab/ai-config`](https://github.com/Morrison-Lab/ai-config)) and enables
 its `ai-config@Morrison-Lab` plugin, along with the `posit-dev-skills` and `sembr`
-marketplaces this template also carries, matching
+marketplaces the qwt template also carries, matching
 [`Morrison-Lab/qbt`](https://github.com/Morrison-Lab/qbt). Declaring is not
 installing: a local session still needs `claude plugin install ai-config@Morrison-Lab`
 once.
