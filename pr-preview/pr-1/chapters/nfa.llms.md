@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 14:17:19 (PST)
+Last modified: 2026-12-09 14:20:40 (PST)
 
 Planned content: nondeterministic finite automata and why they accept exactly the regular languages.
 
