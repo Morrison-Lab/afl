@@ -1,0 +1,28 @@
+---
+title: "Nondeterministic finite automata"
+format:
+  html: default
+  revealjs:
+    output-file: nfa-slides.html
+  pdf:
+    output-file: nfa-handout.pdf
+  docx:
+    output-file: nfa.docx
+---
+
+Planned content:
+nondeterministic finite automata and why they accept exactly the regular languages.
+
+Topics to cover:
+
+- nondeterministic finite automata and epsilon-transitions
+- the subset construction
+- converting between automata and regular expressions
+
+## Background {.unnumbered}
+
+Background pages:
+
+- [Deterministic finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html):
+  every DFA is an NFA,
+  and the subset construction turns an NFA into a DFA
