@@ -23,9 +23,9 @@ project:
     - "!latex-macros/"
 
 website:
-  title: "Quarto Website Template"
-  site-url: https://morrison-lab.github.io/qwt/
-  description: "A template for creating websites with Quarto"
+  title: "Automata and Formal Languages"
+  site-url: https://morrison-lab.github.io/afl/
+  description: "Lecture notes on automata and formal languages: regular languages, nondeterministic automata, context-free grammars, pushdown automata and the Chomsky hierarchy."
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
@@ -40,23 +40,31 @@ website:
   # Ctrl/Cmd-F (find in page) and Ctrl/Cmd-S (save). Keep only "/".
   search:
     keyboard-shortcut: ["/"]
-  repo-url: https://github.com/Morrison-Lab/qwt
+  repo-url: https://github.com/Morrison-Lab/afl
   repo-actions: [edit, issue, source]
   navbar:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Chapters"
+      - text: "Regular languages"
         menu:
-          - text: "Chapter 1: Introduction"
-            href: chapters/chapter1.qmd
-          - text: "Chapter 2: Advanced Topics"
-            href: chapters/chapter2.qmd
-          - text: "Theorem Examples"
-            href: chapters/theorem-examples.qmd
+          - text: "Regular languages and regular expressions"
+            href: chapters/regular-languages.qmd
+          - text: "Nondeterministic finite automata"
+            href: chapters/nfa.qmd
+          - text: "Nonregular languages"
+            href: chapters/nonregular-languages.qmd
+      - text: "Context-free languages"
+        menu:
+          - text: "Context-free grammars"
+            href: chapters/context-free-grammars.qmd
+          - text: "Pushdown automata"
+            href: chapters/pushdown-automata.qmd
+          - text: "The Chomsky hierarchy"
+            href: chapters/chomsky-hierarchy.qmd
     right:
       - icon: github
-        href: https://github.com/Morrison-Lab/qwt
+        href: https://github.com/Morrison-Lab/afl
         aria-label: GitHub
 
   # The sidebar sets the previous/next page links, so keep it in the same
@@ -75,11 +83,16 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Chapters"
+      - section: "Regular languages"
         contents:
-          - chapters/chapter1.qmd
-          - chapters/chapter2.qmd
-          - chapters/theorem-examples.qmd
+          - chapters/regular-languages.qmd
+          - chapters/nfa.qmd
+          - chapters/nonregular-languages.qmd
+      - section: "Context-free languages"
+        contents:
+          - chapters/context-free-grammars.qmd
+          - chapters/pushdown-automata.qmd
+          - chapters/chomsky-hierarchy.qmd
 
 callouty-theorem:
   thm:

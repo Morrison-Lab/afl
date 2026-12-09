@@ -4,8 +4,10 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 ## Project context
 
-`qwt` (Quarto Website Template) is a template repository for [Quarto](https://quarto.org/) websites maintained by the Morrison Lab.
-Downstream repos are created from this template via the GitHub "Use this template" button, so changes here propagate to new books.
+`afl` holds the lecture notes *Automata and Formal Languages* as a [Quarto](https://quarto.org/) website, for WWU's CSCI 401 and CSCI 510 (Automata and Formal Language Theory).
+It was created from the `qwt` template on 2026-12-09.
+Definitions taught in CSCI 201 live in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs) and [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc),
+and complexity theory in [`Morrison-Lab/ccds`](https://github.com/Morrison-Lab/ccds); link to those pages rather than repeat them.
 
 Authoritative style guides:
 
@@ -78,12 +80,11 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 `.claude/settings.json` declares the `Morrison-Lab` marketplace (source:
 [`Morrison-Lab/ai-config`](https://github.com/Morrison-Lab/ai-config)) and enables
 its `ai-config@Morrison-Lab` plugin, along with the `posit-dev-skills` and `sembr`
-marketplaces this template also carries, matching
+marketplaces the qwt template also carries, matching
 [`Morrison-Lab/qbt`](https://github.com/Morrison-Lab/qbt). Declaring is not
 installing: a local session still needs `claude plugin install ai-config@Morrison-Lab`
-once. Because this is a template repository, this declaration is copied once into
-every repo created from it --- an omission here silently ships to every downstream
-site.
+once.
+This declaration came from the qwt template.
 
 ## Pull request expectations
 
@@ -94,7 +95,8 @@ site.
 
 ## Things to avoid
 
-- Adding new top-level dependencies (R packages, Quarto extensions) without a clear reason; this is a template, so every dependency lands in every downstream book.
+- Adding new top-level dependencies (R packages, Quarto extensions) without a clear reason;
+  each one adds upkeep.
 - Reformatting unrelated files.
 - Inventing URLs or citations --- only use sources actually present in `references.bib` or explicitly provided.
 
@@ -109,4 +111,9 @@ the ai-config plugin), read
 before starting work, and follow it alongside this file.
 This file's own instructions add to those rules, and win only where they are
 more specific.
+
+Also follow [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/)
+(source: <https://github.com/Morrison-Lab/psc>) for code and, for prose,
+[*Principles of Scientific Writing*](https://morrison-lab.github.io/psw/)
+(source: <https://github.com/Morrison-Lab/psw>).
 <!-- ai-config:end -->
