@@ -5,7 +5,7 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 ## Project context
 
 `afl` holds the lecture notes *Automata and Formal Languages* as a [Quarto](https://quarto.org/) website, for WWU's CSCI 401 and CSCI 510 (Automata and Formal Language Theory).
-It was created from the [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) template on 2026-12-09.
+It was created from the `qwt` template on 2026-12-09.
 Definitions taught in CSCI 201 live in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs) and [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc),
 and complexity theory in [`Morrison-Lab/ccds`](https://github.com/Morrison-Lab/ccds); link to those pages rather than repeat them.
 
@@ -96,7 +96,7 @@ This declaration came from the qwt template.
 ## Things to avoid
 
 - Adding new top-level dependencies (R packages, Quarto extensions) without a clear reason;
-  each dependency is one more thing to keep updated.
+  each one adds upkeep.
 - Reformatting unrelated files.
 - Inventing URLs or citations --- only use sources actually present in `references.bib` or explicitly provided.
 

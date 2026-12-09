@@ -12,7 +12,7 @@ format:
 
 # Welcome {.unnumbered}
 
-These notes collect the theory of automata and formal languages
+*Automata and Formal Languages* collects the theory of automata and formal languages
 that follows the finite automata of CSCI 201.
 Deterministic finite automata are defined in the
 [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/chapters/dfa.html) notes,

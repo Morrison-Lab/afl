@@ -10,7 +10,7 @@ format:
     output-file: chomsky-hierarchy.docx
 ---
 
-This page places the regular and context-free languages among the larger classes that Turing machines recognize.
+Planned content: where the regular and context-free languages sit among the larger classes that Turing machines recognize.
 
 This page is a stub.
 It will cover:

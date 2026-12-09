@@ -10,7 +10,7 @@ format:
     output-file: context-free-grammars.docx
 ---
 
-This page covers grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.
+Planned content: grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.
 
 This page is a stub.
 It will cover:

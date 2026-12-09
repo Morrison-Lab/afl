@@ -10,7 +10,7 @@ format:
     output-file: pushdown-automata.docx
 ---
 
-This page covers the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.
+Planned content: the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.
 
 This page is a stub.
 It will cover:
