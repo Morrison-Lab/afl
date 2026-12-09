@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 15:03:07 (PST)
+Last modified: 2026-12-09 15:05:44 (PST)
 
 Planned content: grammars that generate languages, such as the syntax of programming languages, that no finite automaton accepts.
 
