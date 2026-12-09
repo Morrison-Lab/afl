@@ -5,7 +5,7 @@ This repository carries two licenses, one for words and pictures and one for cod
 | What | License |
 | --- | --- |
 | The notes: prose, equations, exercises and solutions, figures and diagrams in `chapters/`, `images/`, `index.qmd` and the rendered site | [Creative Commons Attribution 4.0 International](#creative-commons-attribution-40-international) (CC BY 4.0) |
-| Code: the R package in `R/`, the figure scripts in `images/`, the Lua filters, the stylesheets and page includes, the workflow and helper scripts, and the code chunks in the notes | [MIT License](#mit-license) |
+| Code: the R package in `R/`, the Lua filters, the stylesheets and page includes, the workflow and helper scripts, and the code chunks in the notes | [MIT License](#mit-license) |
 
 Not covered by either license, and not ours to license:
 
@@ -17,9 +17,8 @@ Not covered by either license, and not ours to license:
   `coatless-quarto/custom-callout`, by James Joseph Balamuta, publishes no license, so no license here covers it.
   It is not committed here: `tools/install-extensions.py` fetches it into `_extensions/` when the site renders.
   The other extensions (`div-anchors`, `equation-anchors` and `slidebreak`) came with the [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) template
-  and are under the MIT License below, with the template's copyright line.
+  and are under the MIT License below.
 
-Credit for the notes is in [`index.qmd`](index.qmd) and in each page's **Source** note.
 When reusing the notes, credit "Automata and Formal Languages notes, Morrison-Lab/afl",
 link the license, and say what you changed.
 
@@ -27,9 +26,7 @@ The plain-text `LICENSE` file holds the MIT License alone, for the R package (`L
 
 ## MIT License
 
-Copyright (c) 2026 UCD-SERG (the qwt template)
-
-Copyright (c) 2026 The authors of the Automata and Formal Languages notes
+Copyright (c) 2026 Morrison Lab contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
