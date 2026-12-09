@@ -31,13 +31,13 @@ These notes are new, and every page is still a stub that lists what it will cove
 The planned pages are:
 
 - **Regular languages**:
-  - [Regular languages and regular expressions](chapters/regular-languages.qmd)
-  - [Nondeterministic finite automata](chapters/nfa.qmd)
-  - [Nonregular languages](chapters/nonregular-languages.qmd)
+  - the [Regular languages and regular expressions](chapters/regular-languages.qmd) page
+  - the [Nondeterministic finite automata](chapters/nfa.qmd) page
+  - the [Nonregular languages](chapters/nonregular-languages.qmd) page
 - **Context-free languages**:
-  - [Context-free grammars](chapters/context-free-grammars.qmd)
-  - [Pushdown automata](chapters/pushdown-automata.qmd)
-  - [The Chomsky hierarchy](chapters/chomsky-hierarchy.qmd)
+  - the [Context-free grammars](chapters/context-free-grammars.qmd) page
+  - the [Pushdown automata](chapters/pushdown-automata.qmd) page
+  - the [The Chomsky hierarchy](chapters/chomsky-hierarchy.qmd) page
 
 The notes are available in multiple formats:
 
