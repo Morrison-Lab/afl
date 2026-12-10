@@ -61,6 +61,16 @@ is a free textbook that covers the topics of these notes:
 Both chapters end with exercises.
 The book's Chapters 4 to 6 go on to Turing machines, decidability and complexity.
 
+Marco Morazán's
+[*Programming-Based Formal Languages and Automata Theory: Design, Implement, Validate, and Prove*](https://doi.org/10.1007/978-3-031-43973-5)
+(Springer, 2024)
+teaches the same theory by programming:
+readers build and test automata in FSM,
+a language embedded in [Racket](https://racket-lang.org/),
+the language of CSCI 201.
+It is not free;
+the Racket website lists it among its [books](https://racket-lang.org/books.html).
+
 ## License {.unnumbered}
 
 The notes are released under the
