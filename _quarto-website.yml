@@ -231,6 +231,11 @@ format:
     # bundled with callouty-theorem). HTML only: decks and handouts are
     # unchanged.
     def-list: true
+    # A link to a definition, theorem, section or other numbered element on
+    # another page, or on another lab site, shows that element in a pop-up on
+    # hover or keyboard focus, as Quarto's own cross-references do
+    # (xref-previews.lua, bundled with callouty-theorem 1.9.0).
+    xref-previews: true
   docx:
     # Pandoc has no macro definitions for Word, so it prints each formula that
     # uses a lab macro as raw TeX and warns "Could not convert TeX math", which
