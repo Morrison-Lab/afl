@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 02:14:41 (PST)
+Last modified: 2026-12-10 02:16:30 (PST)
 
 # Welcome
 
@@ -41,7 +41,7 @@ Anil Maheshwari and Michiel Smid’s [*Introduction to Theory of Computation*](h
 
 Both chapters end with exercises. The book’s Chapters 4 to 6 go on to Turing machines, decidability and complexity.
 
-Marco Morazán’s [*Programming-Based Formal Languages and Automata Theory: Design, Implement, Validate, and Prove*](https://doi.org/10.1007/978-3-031-43973-5) (Springer, 2024) teaches the same theory by programming: readers build and test automata in FSM, a language embedded in [Racket](https://racket-lang.org/), the language of CSCI 201. It is not free; the Racket website lists it among its [books](https://racket-lang.org/books.html).
+Marco Morazán’s [*Programming-Based Formal Languages and Automata Theory: Design, Implement, Validate, and Prove*](https://doi.org/10.1007/978-3-031-43973-5) (Springer, 2024) teaches the same theory by programming: readers build and test automata in FSM, a language embedded in [Racket](https://racket-lang.org/), the language of [CSCI 201](https://morrison-lab.github.io/csci201/)’s labs. It is a commercial book, not free. The Racket website lists it among its [books](https://racket-lang.org/books.html).
 
 ## License
 
