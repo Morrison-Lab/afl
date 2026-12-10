@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 18:43:10 (PST)
+Last modified: 2026-12-10 00:41:18 (PST)
 
 # Welcome
 
@@ -31,6 +31,15 @@ The notes are available in multiple formats:
 - **RevealJS Slides**: Each page can generate a presentation format with `-slides.html` suffix
 - **PDF Handouts**: Each page can generate a PDF handout with `-handout.pdf` suffix
 - **DOCX Documents**: Each page can generate a Microsoft Word document with `.docx` extension
+
+## Further reading
+
+Anil Maheshwari and Michiel Smid’s [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/) is a free textbook that covers the topics of these notes:
+
+- Chapter 2 covers nondeterministic finite automata, regular expressions, and the pumping lemma for nonregular languages.
+- Chapter 3 covers context-free grammars, Chomsky normal form, pushdown automata, and the pumping lemma for context-free languages.
+
+Both chapters end with exercises. The book’s Chapters 4 to 6 go on to Turing machines, decidability and complexity.
 
 ## License
 
