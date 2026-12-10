@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-09 16:59:00 (PST)
+Last modified: 2026-12-09 17:09:57 (PST)
 
 Planned content: the pushdown automaton, a finite automaton with a stack, and why it accepts exactly the context-free languages.
 
