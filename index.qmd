@@ -50,7 +50,7 @@ The notes are available in multiple formats:
 ## Further reading {.unnumbered}
 
 Anil Maheshwari and Michiel Smid's
-[*Introduction to Theory of Computation*](http://cglab.ca/~michiel/TheoryOfComputation/)
+[*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/)
 is a free textbook that covers the topics of these notes:
 
 - Chapter 2 covers nondeterministic finite automata, regular expressions,
