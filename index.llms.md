@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-10 01:40:23 (PST)
+Last modified: 2026-12-10 02:34:46 (PST)
 
 # Welcome
 
@@ -40,6 +40,8 @@ Anil Maheshwari and Michiel Smid’s [*Introduction to Theory of Computation*](h
 - Chapter 3 covers context-free grammars, Chomsky normal form, pushdown automata, and the pumping lemma for context-free languages.
 
 Both chapters end with exercises. The book’s Chapters 4 to 6 go on to Turing machines, decidability and complexity.
+
+Marco Morazán’s [*Programming-Based Formal Languages and Automata Theory: Design, Implement, Validate, and Prove*](https://doi.org/10.1007/978-3-031-43973-5) (Springer, 2024) teaches the same theory by programming: readers build and test automata in FSM, a language embedded in [Racket](https://racket-lang.org/), the language of [CSCI 201](https://morrison-lab.github.io/csci201/)’s labs. It is a commercial book, not free. The Racket website lists it among its [books](https://racket-lang.org/books.html).
 
 ## License
 
