@@ -23,7 +23,7 @@ Topics to cover:
 
 Background pages:
 
-- [Models of computation](https://morrison-lab.github.io/ccds/models-of-computation.html):
+- [Models of computation](https://morrison-lab.github.io/acc/models-of-computation.html):
   Turing machines are defined there
-- [Computability](https://morrison-lab.github.io/ccds/computability.html):
+- [Computability](https://morrison-lab.github.io/acc/computability.html):
   undecidable problems are covered there

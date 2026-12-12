@@ -21,7 +21,7 @@ and sets and functions in the
 the pages here link to both
 rather than repeat them.
 Turing machines, computability and complexity are on the
-[Computational Complexity for Data Science](https://morrison-lab.github.io/ccds/) site.
+[Algorithmic Computability and Complexity](https://morrison-lab.github.io/acc/) site.
 
 They serve WWU's CSCI 401 and CSCI 510 (Automata and Formal Language Theory)
 at [Western Washington University](https://www.wwu.edu/).
