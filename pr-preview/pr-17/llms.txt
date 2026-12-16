@@ -1,0 +1,13 @@
+# Automata and Formal Languages
+
+> Lecture notes on automata and formal languages: regular languages, nondeterministic automata, context-free grammars, pushdown automata and the Chomsky hierarchy.
+
+## Pages
+
+- [Automata and Formal Languages](https://morrison-lab.github.io/afl/index.llms.md)
+- [Pushdown automata](https://morrison-lab.github.io/afl/chapters/pushdown-automata.llms.md)
+- [Nondeterministic finite automata](https://morrison-lab.github.io/afl/chapters/nfa.llms.md)
+- [The Chomsky hierarchy](https://morrison-lab.github.io/afl/chapters/chomsky-hierarchy.llms.md)
+- [Context-free grammars](https://morrison-lab.github.io/afl/chapters/context-free-grammars.llms.md)
+- [Nonregular languages](https://morrison-lab.github.io/afl/chapters/nonregular-languages.llms.md)
+- [Regular languages and regular expressions](https://morrison-lab.github.io/afl/chapters/regular-languages.llms.md)
