@@ -13,5 +13,5 @@ quarto render
 
 ## License
 
-The notes are under CC BY 4.0 and the code under the MIT License;
+The notes are under CC BY-SA 4.0 and the code under the MIT License.
 [LICENSE.md](LICENSE.md) says which covers what.
