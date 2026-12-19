@@ -36,11 +36,19 @@ Authoritative style guides:
 - `anchor-index.py` --- `post-render` step that writes `_site/anchor-index.json`, which page holds each id, for `anchor-landing.html`;
   a site that vendors `anchor-landing.html` needs this step too, or its moved ids are not followed.
   The index also records each cross-referenceable id's number and title, each page's title and the site's title, for `cross-site-xrefs.lua`
-- `cross-site-xrefs.lua` --- filter that turns `@mcs:def-function`, a label on another lab notes site, into a link to the page of that site that holds it, labeled "Definition 1 in Functions (Math for Computer Science)";
-  it fetches that site's `anchor-index.json` at render time and caches it in `.quarto/cross-site-xrefs/`
-- `label-first.lua` --- PDF-only post-render filter that moves each remark's and solution's `\label` to just after its title, so a callout box split across pages cannot drop it (the same file as in `Morrison-Lab/mcs`)
-- `cross-page-refs.lua` --- filter that turns `@def-foo`, cited on one page and defined on another page of the site, into a link to that page, which Quarto's own cross-references cannot do across website pages;
-  a site that includes subfiles from another lab site's submodule lists those submodules under `cross-page-refs: fallbacks:` (the same file as in `Morrison-Lab/dsc` and `Morrison-Lab/fp`)
+- `_extensions/Morrison-Lab/qwx/` --- the lab's shared filters, from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) (do not edit them here;
+  fix them in qwx and run `quarto update Morrison-Lab/qwx`).
+  `_quarto.yml` lists the extension first, which runs its three filters:
+  - `cross-site-xrefs.lua` turns `@mcs:def-function`, a label on another lab notes site, into a link to the page of that site that holds it, labeled "Definition 1 in Functions (Math for Computer Science)";
+    it fetches that site's `anchor-index.json` at render time and caches it in `.quarto/cross-site-xrefs/`.
+    When the named site lacks the id and exactly one site in its `fallback-sites` list holds it, it links there and warns with the prefix to write instead;
+    when several hold it, the id is ambiguous: a citation stays unresolved, and a `[text](@site:id)` link points at the named site
+  - `cross-page-refs.lua` turns `@def-foo` into a link to the page of this site that defines it, which Quarto's own cross-references cannot do across website pages;
+    a site that includes subfiles from another lab site's submodule lists those submodules under `cross-page-refs: fallbacks:`
+  - `a11y.lua` (with `a11y.css` and `a11y.js`) fixes [the accessibility problems of the rendered HTML that csci201#203 lists](https://github.com/Morrison-Lab/csci201/issues/203)
+
+  The PDF format lists `label-first.lua` by path, at `post-render`.
+  It moves the `\label` of each remark or solution to just after its title, so a callout box split across pages cannot drop it
 - `tabset-code-in-tabs.html` --- HTML and revealjs include (`include-after-body`) that moves each folded code cell into the language tab it belongs to, since Quarto hoists a cross-referenced figure's code fold out of its tabset (the same file as in `Morrison-Lab/mds`)
 - `styles.css` --- website styling; `styles-reveal.scss`, `qwt-reveal-toggle.html` (the same four-theme dropdown for slides), and the `revealjs-*.lua` filters drive the reveal.js slide output
 - `assets/`, `images/` --- static image and asset files (site pages, docs, CI/PR screenshots)
