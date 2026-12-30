@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 01:17:51 (PST)
+Last modified: 2026-12-30 14:41:43 (PST)
 
 Planned content: formal languages as sets of strings, the regular languages, and the regular expressions that describe them.
 

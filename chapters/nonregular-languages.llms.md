@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-30 01:17:51 (PST)
+Last modified: 2026-12-30 14:41:43 (PST)
 
 Planned content: how to prove that a language is not regular, and how to find the smallest automaton for one that is.
 
