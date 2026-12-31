@@ -22,6 +22,13 @@
       "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
       "sha256": "409945e1a7b01f4852fee0ecac80c2f39d01a222ff06ed9c498e6ef90172aa75",
       "source_url": "https://github.com/Morrison-Lab/qwt/blob/0cfef5de551ce2671434ce083c3d26030ea98dcb/.github/ISSUE_TEMPLATE/request-a-change.yml"
+    },
+    {
+      "path": ".github/scripts/add-page-banners.py",
+      "source_path": ".github/scripts/add-page-banners.py",
+      "commit": "996e5abc3a7434de648a317e615e08ee221665d0",
+      "sha256": "e4128d60f5557d56348ce06967b273a6721148a0c56a19668fe68cd7a9eed960",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/996e5abc3a7434de648a317e615e08ee221665d0/.github/scripts/add-page-banners.py"
     }
   ]
 }
